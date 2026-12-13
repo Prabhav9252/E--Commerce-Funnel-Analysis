@@ -1,0 +1,10 @@
+pandas>=2.0
+numpy>=1.24
+matplotlib>=3.7
+seaborn>=0.12
+plotly>=5.18
+kaleido>=0.2.1      # static Plotly images so charts render on GitHub
+openpyxl>=3.1       # Excel report export
+faker>=20.0         # synthetic data generation
+jupyterlab>=4.0
+nbconvert>=7.0
