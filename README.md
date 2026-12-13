@@ -101,6 +101,6 @@ Python (pandas, NumPy, Matplotlib, Seaborn, Plotly, Faker) · SQL · Excel (open
 
 ## Author
 
-**Prabhav Gupta**: [LinkedIn](https://www.linkedin.com/in/<your-handle>) · [GitHub](https://github.com/<your-username>)
+**Prabhav Gupta**: [LinkedIn](https://www.linkedin.com/in/prabhav9252) · [GitHub](https://github.com/Prabhav9252)
 
 Released under the [MIT License](LICENSE).
